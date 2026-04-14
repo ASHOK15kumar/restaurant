@@ -49,8 +49,7 @@ class VenderReg(forms.ModelForm):
             'state': forms.TextInput(attrs={'class': 'form-control'}),
             'zip_code': forms.TextInput(attrs={'class': 'form-control'}),
         }
-
-
+        
 # ----------------------------
 # MENU FORM
 # ----------------------------
